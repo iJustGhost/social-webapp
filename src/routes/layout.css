@@ -1,0 +1,11 @@
+@import 'tailwindcss';
+
+body {
+	@apply bg-black text-white;
+}
+
+input[type='text'],
+input[type='password'],
+input[type='email'] {
+	@apply bg-gray-700 w-full h-12 p-4 rounded-3xl focus:outline-none;
+}
